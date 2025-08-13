@@ -1,0 +1,69 @@
+.rocketContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding: 2rem;
+}
+
+.rocket {
+  width: 300px;
+  height: auto;
+  transition: transform 0.3s ease-in-out;
+}
+
+.launching {
+  animation: rocketLift 1s ease-in-out forwards;
+}
+
+@keyframes rocketLift {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-80px); }
+}
+
+/* Individual Stages */
+.stage1 {
+  fill: #00d8ff;
+  transition: opacity 0.5s;
+}
+.stage2 {
+  fill: #8f00ff;
+  transition: opacity 0.5s;
+}
+.stage3 {
+  fill: #ffe600;
+  transition: opacity 0.5s;
+}
+.stage4 {
+  fill: #ffffff;
+  transition: opacity 0.5s;
+}
+
+.thrusterFire {
+  fill: orange;
+  animation: fireFlicker 0.2s infinite alternate;
+}
+
+@keyframes fireFlicker {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(1.1); opacity: 0.6; }
+}
+
+
+.svgPath {
+  fill: transparent;
+  stroke: white;
+  stroke-width: 4px;
+  stroke-dasharray: 500;
+  stroke-dashoffset: 500;
+  animation: appear 2s ease-in-out 1 forwards;
+}
+
+@keyframes appear {
+  0% {
+    stroke-dashoffset: 500;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}

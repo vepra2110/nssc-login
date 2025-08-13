@@ -1,0 +1,14 @@
+/* ProgressBar.module.css */
+.progressBar {
+  width: 100%;
+  max-width: 500px;
+  margin: 20px auto 40px auto;
+  display: block;
+}
+
+.progressBarContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
